@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="contact-container">
+        <div class="contact-header">
+            <h1>Contact Me</h1>
+            <p>I'm always open to new opportunities, collaborations, or even just a quick chat. Whether you have a project in mind or want to learn more about my work, feel free to reach out.</p>
+            <p>I'll do my best to get back to you as soon as possible.</p>
+        </div>
+
+        <div class="contact-info-section">
+            <h2>Get in Touch</h2>
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <span class="icon">📧</span>
+                    <p><strong>Email:</strong> <a href="mailto:tornkolliejeremiah@gmail.com">tornkolliejeremiah@gmail.com</a></p>
+                </div>
+                <div class="contact-method">
+                    <span class="icon">📱</span>
+                    <p><strong>Phone:</strong> <a href="tel:+919904569142">+91 9904569142</a></p>
+                </div>
+                <div class="contact-method">
+                    <span class="icon">📍</span>
+                    <p><strong>Location:</strong> India</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h2>Let's Work Together</h2>
+        <p>If you’re looking for a Web Developer or an aspiring Data Scientist who is passionate, reliable, and constantly improving, I’d love to hear from you.</p>
+        <p>Send me a message and let’s build something impactful together.</p>
+         <div>
+            <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Enter your message here..." rows="6" required></textarea>
+          </div>
+          
+          <button type="submit" class="submit-btn">Send Message</button>
+          <div id="formMessage" class="form-message"></div>
+        </form>
+        </div>
+    </div>
+    <a href="index.html" class="back-home-btn">← Back to Home</a>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const messageDiv = document.getElementById('formMessage');
+            messageDiv.textContent = 'Thank you for your message! I will get back to you soon.';
+            messageDiv.style.color = 'green';
+            this.reset();
+            setTimeout(() => {
+                messageDiv.textContent = '';
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
